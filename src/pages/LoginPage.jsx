@@ -114,7 +114,7 @@ export default function LoginPage() {
 
           <div className="mt-8 pt-6 border-t border-gray-200 dark:border-gray-800">
             <p className="text-xs text-gray-400 dark:text-gray-500">
-              Default: <span className="font-medium text-gray-600 dark:text-gray-400">admin</span> / <span className="font-medium text-gray-600 dark:text-gray-400">password123</span>
+              Default: <span className="font-medium text-gray-600 dark:text-gray-400">admin</span> / <span className="font-medium text-gray-600 dark:text-gray-400">pastibisa</span>
             </p>
           </div>
         </div>
